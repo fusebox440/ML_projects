@@ -1,12 +1,13 @@
-# 🧠 Machine Learning Projects Portfolio
+# 🎯 Advanced ML Portfolio - fusebox440
 
 <div align="center">
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://python.org)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/fusebox440/ml-projects-portfolio/graphs/commit-activity)
+[![Created by](https://img.shields.io/badge/Created%20by-fusebox440-brightgreen.svg)](https://github.com/fusebox440)
+[![Contact](https://img.shields.io/badge/Email-lakshyakhetan00%40gmail.com-red.svg)](mailto:lakshyakhetan00@gmail.com)
 
-*A comprehensive collection of machine learning projects spanning healthcare, finance, real estate, smart cities, and specialized applications.*
+*🚀 Premium machine learning portfolio by fusebox440 - 25+ enterprise-grade projects across healthcare, finance, real estate, smart cities, and specialized domains.*
 
 [🚀 Quick Start](#quick-start) • [📊 Projects](#projects-overview) • [🏗️ Architecture](#architecture) • [📚 Documentation](#documentation)
 
@@ -39,8 +40,8 @@ This portfolio showcases **25 production-ready machine learning projects** organ
 
 ```bash
 # Clone the repository
-git clone https://github.com/fusebox440/ml-projects-portfolio.git
-cd ml-projects-portfolio
+git clone https://github.com/fusebox440/advanced-ml-portfolio.git
+cd advanced-ml-portfolio
 
 # Create virtual environment
 python -m venv venv
@@ -361,8 +362,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ### 🌟 Star this repository if you find it helpful!
 
-**Made with ❤️ by [fusebox440](https://github.com/fusebox440)**
+**💻 Developed & Maintained by [fusebox440](https://github.com/fusebox440)**  
+**📧 Contact: lakshyakhetan00@gmail.com**  
+**🔗 Connect with me for collaborations and opportunities**
 
-[⬆️ Back to Top](#-machine-learning-projects-portfolio)
+[⬆️ Back to Top](#-advanced-ml-portfolio---fusebox440)
 
 </div>
